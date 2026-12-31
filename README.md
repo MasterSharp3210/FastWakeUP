@@ -230,7 +230,7 @@ chmod +x ~/wake.sh
    ```
 2. Run the wake script:
    ```bash
-   ./wake.sh
+   bash wake.sh
    ```
 3. Wait a few seconds for Windows to resume and turn on the display stack.
 4. Open **Chrome Remote Desktop** and connect to your PC.
